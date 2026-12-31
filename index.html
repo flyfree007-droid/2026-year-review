@@ -1,21 +1,21 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>2026 · 我给自己配了一支 AI 队伍｜一个 43 岁 HR 的年度总结</title>
-<meta name="description" content="一个 43 岁 HR 的 2026 年度折腾报告：125 天、88 个活跃日、447 场人机对话；从零学 AI、写文章、做游戏，还挖了一个科幻小说的新坑。">
+<title>2026 · 我给自己配了一支 AI 队伍｜一个 HR 的年度总结</title>
+<meta name="description" content="一个 HR 的 2026 年度折腾报告：125 天、88 个活跃日、447 场人机对话；从零学 AI、写文章、做游戏，还挖了一个科幻小说的新坑。">
 <meta name="theme-color" content="#05070f">
 <meta property="og:type" content="website">
-<meta property="og:title" content="43 岁，我给自己配了一支 AI 队伍">
-<meta property="og:description" content="不是逆袭剧本。是一个 HR 老兵，在 AI 时代认真折腾的 2026。">
+<meta property="og:title" content="2026 · 我给自己配了一支 AI 队伍">
+<meta property="og:description" content="不是逆袭剧本。是一个爱折腾的 HR，在 AI 时代认真记录的 2026。">
 <meta property="og:url" content="https://flyfree007-droid.github.io/2026-year-review/">
 <meta property="og:image" content="https://flyfree007-droid.github.io/2026-year-review/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="43 岁，我给自己配了一支 AI 队伍">
-<meta name="twitter:description" content="一个 43 岁 HR 的 2026 年度折腾报告：125 天、88 个活跃日、447 场人机对话。">
+<meta name="twitter:title" content="2026 · 我给自己配了一支 AI 队伍">
+<meta name="twitter:description" content="一个 HR 的 2026 年度折腾报告：125 天、88 个活跃日、447 场人机对话。">
 <meta name="twitter:image" content="https://flyfree007-droid.github.io/2026-year-review/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script>document.documentElement.classList.add('js');</script>
@@ -69,6 +69,10 @@ main,footer{position:relative;z-index:2;}
 @keyframes loaderFallback{to{opacity:0;visibility:hidden;}}
 .loader-inner{text-align:center;width:min(78vw,360px);}
 .loader-mark{font-family:var(--display);font-weight:900;font-size:17px;letter-spacing:.3em;color:var(--teal);margin-bottom:14px;}
+.loader-orb{position:relative;display:grid;place-items:center;width:min(76vw,300px);height:clamp(138px,22vw,178px);margin:0 auto;}
+.loader-orb::before,.loader-orb::after{content:"";position:absolute;border-radius:50%;pointer-events:none;}
+.loader-orb::before{inset:0 8%;border:1px solid rgba(255,255,255,.07);border-top-color:rgba(94,234,212,.75);border-right-color:rgba(147,148,255,.65);animation:spin 2.4s linear infinite;}
+.loader-orb::after{inset:-8% 0;border:1px solid rgba(255,255,255,.055);border-bottom-color:rgba(255,134,189,.7);border-left-color:rgba(255,211,110,.75);animation:spin 3.6s linear infinite reverse;}
 .loader-year{font-family:var(--display);font-weight:900;font-size:clamp(78px,17vw,132px);line-height:1;letter-spacing:-.05em;background:linear-gradient(100deg,#fff,#ffd36e 35%,#ff86bd 60%,#9394ff 85%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 30px rgba(147,148,255,.35));}
 .loader-bar{height:3px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin:26px auto 12px;}
 .loader-bar i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--teal),var(--violet),var(--pink),var(--gold));transition:width .2s ease;}
@@ -341,6 +345,90 @@ footer a:hover{color:var(--gold);}
   .cursor-glow{display:none;}
   .aurora{animation:none!important;}
 }
+
+/* ===== enhanced motion layer ===== */
+.aurora{opacity:.42;}
+.ticker-outer:hover .ticker{animation-play-state:paused;}
+.hero h1 em,.sec-title em,.outro-title em{background-size:220% auto;animation:shine 8s linear infinite;}
+.hero-year{animation:shine 9s linear infinite,yearGlow 4.5s ease-in-out infinite alternate;}
+@keyframes yearGlow{from{filter:drop-shadow(0 0 28px rgba(147,148,255,.24));}to{filter:drop-shadow(0 0 54px rgba(255,134,189,.34));}}
+
+/* ----- 00 crew: 3D rotating ring ----- */
+.crew-section{padding-top:clamp(70px,8vw,110px);}
+.crew-layout{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,.9fr) minmax(300px,1.1fr);gap:clamp(16px,3vw,40px);align-items:center;padding:clamp(24px,3.6vw,46px);border:1px solid var(--line);border-radius:32px;background:radial-gradient(ellipse at 74% 42%,rgba(147,148,255,.16),transparent 58%),linear-gradient(155deg,rgba(255,255,255,.075),rgba(255,255,255,.018));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 30px 90px rgba(0,0,0,.32);}
+.crew-layout::before{content:"";position:absolute;inset:-55%;background:conic-gradient(from 0deg,transparent 0deg,rgba(94,234,212,.12) 35deg,transparent 80deg,transparent 150deg,rgba(255,134,189,.11) 190deg,transparent 235deg,transparent 280deg,rgba(147,148,255,.14) 320deg,transparent 360deg);animation:spin 24s linear infinite;pointer-events:none;}
+.crew-copy{position:relative;z-index:3;}
+.crew-count{display:flex;align-items:baseline;gap:7px;font-family:var(--display);margin-bottom:12px;}
+.crew-count #crewIndex{font-size:clamp(48px,6vw,72px);font-weight:900;line-height:1;letter-spacing:-.04em;background:linear-gradient(120deg,var(--gold),var(--pink) 55%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.crew-count small{font-size:15px;letter-spacing:.08em;color:var(--dim);}
+.crew-role{font-size:clamp(30px,4vw,50px);font-weight:800;line-height:1.2;letter-spacing:-.02em;margin:0 0 12px;min-height:1.25em;text-shadow:0 0 34px rgba(147,148,255,.22);}
+.crew-desc{font-size:clamp(15px,1.65vw,17.5px);line-height:1.9;color:var(--muted);margin:0 0 22px;min-height:5.5em;max-width:410px;}
+.crew-controls{display:flex;align-items:center;flex-wrap:wrap;gap:9px;}
+.crew-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(255,255,255,.055);color:var(--ink);font-size:17px;cursor:pointer;display:grid;place-items:center;transition:all .25s;}
+.crew-btn:hover{background:rgba(255,211,110,.16);border-color:rgba(255,211,110,.55);color:var(--gold);transform:translateY(-2px);}
+.crew-auto{height:42px;padding:0 16px;border-radius:999px;border:1px solid rgba(94,234,212,.32);background:rgba(94,234,212,.09);color:var(--teal);font-size:12.5px;letter-spacing:.05em;cursor:pointer;transition:all .25s;}
+.crew-auto:hover{background:rgba(94,234,212,.17);}
+.crew-auto.is-off{color:var(--dim);border-color:var(--line);background:rgba(255,255,255,.035);}
+.crew-dots{display:flex;align-items:center;gap:6px;margin-left:3px;}
+.crew-dots i{display:block;width:6px;height:6px;border-radius:99px;background:rgba(255,255,255,.22);transition:all .35s cubic-bezier(.2,.8,.2,1);}
+.crew-dots i.on{width:20px;background:linear-gradient(90deg,var(--teal),var(--gold));box-shadow:0 0 12px rgba(255,211,110,.45);}
+.crew-stage{position:relative;z-index:2;width:100%;max-width:560px;aspect-ratio:1/1;margin:0 auto;perspective:1100px;display:grid;place-items:center;touch-action:pan-y;cursor:grab;--r:232px;--cw:150px;--ch:178px;user-select:none;-webkit-user-select:none;}
+.crew-stage:active{cursor:grabbing;}
+.crew-stage::after{content:"";position:absolute;left:26%;bottom:4%;width:48%;height:22px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(20px);pointer-events:none;}
+.crew-ring{position:absolute;inset:0;display:grid;place-items:center;transform-style:preserve-3d;transform:rotateX(-8deg) rotateY(0deg);transition:transform 1s cubic-bezier(.2,.8,.2,1);will-change:transform;}
+.crew-card{position:absolute;left:50%;top:50%;width:var(--cw);height:var(--ch);margin-left:calc(var(--cw) / -2);margin-top:calc(var(--ch) / -2);border-radius:21px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(155deg,rgba(23,29,56,.94),rgba(9,13,28,.96));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:rotateY(calc(var(--i) * 60deg)) translateZ(var(--r));box-shadow:inset 0 0 0 1px rgba(255,255,255,.04),0 24px 50px rgba(0,0,0,.4);}
+.crew-card::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at 50% 0%,var(--c,rgba(94,234,212,.24)),transparent 66%);pointer-events:none;}
+.crew-card.is-front{border-color:rgba(255,255,255,.45);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),0 0 46px var(--c,rgba(94,234,212,.28)),0 24px 50px rgba(0,0,0,.4);}
+.crew-card .ico{position:relative;font-size:36px;line-height:1;filter:drop-shadow(0 4px 12px rgba(255,211,110,.25));}
+.crew-card b{position:relative;font-size:18px;font-weight:800;letter-spacing:.02em;color:var(--ink);}
+.crew-card small{position:relative;font-family:var(--display);font-size:9px;letter-spacing:.16em;color:var(--dim);}
+.crew-core{position:absolute;left:50%;top:50%;width:106px;height:106px;margin:-53px 0 0 -53px;border-radius:50%;display:grid;place-items:center;z-index:5;background:radial-gradient(circle at 35% 28%,rgba(255,239,198,.98),rgba(255,159,197,.94) 46%,rgba(147,148,255,.92));box-shadow:0 0 50px rgba(147,148,255,.6),0 0 110px rgba(255,134,189,.3);color:#1a1220;font-family:var(--display);font-weight:900;font-size:31px;pointer-events:none;}
+.crew-core::before,.crew-core::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.28);animation:crewPulse 2.8s ease-out infinite;pointer-events:none;}
+.crew-core::before{inset:-12px;}
+.crew-core::after{inset:-25px;animation-delay:1.4s;}
+.crew-core span{position:relative;z-index:1;}
+@keyframes crewPulse{0%{transform:scale(.9);opacity:.85;}70%,100%{transform:scale(1.26);opacity:0;}}
+
+/* ----- floating chapter dots & dock ----- */
+.chapter-dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:550;display:flex;flex-direction:column;align-items:center;gap:13px;}
+.chapter-dots a{position:relative;display:flex;align-items:center;justify-content:center;width:28px;height:13px;text-decoration:none;}
+.chapter-dots a span{display:block;width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.24);transition:all .35s cubic-bezier(.2,.8,.2,1);}
+.chapter-dots a:hover span{background:var(--gold);transform:scale(1.3);}
+.chapter-dots a.is-active span{width:24px;background:linear-gradient(90deg,var(--teal),var(--gold));box-shadow:0 0 16px rgba(255,211,110,.55);}
+.chapter-dots a::after{content:attr(data-label);position:absolute;right:36px;top:50%;transform:translateY(-50%) translateX(6px);opacity:0;pointer-events:none;white-space:nowrap;font-size:12px;color:var(--ink);background:rgba(11,16,33,.9);border:1px solid var(--line);padding:3px 9px;border-radius:8px;transition:all .25s;}
+.chapter-dots a:hover::after{opacity:1;transform:translateY(-50%) translateX(0);}
+.float-dock{position:fixed;right:24px;bottom:26px;z-index:670;display:flex;flex-direction:column;gap:10px;opacity:0;transform:translateY(16px) scale(.94);pointer-events:none;transition:opacity .4s ease,transform .4s cubic-bezier(.2,.8,.2,1);}
+.float-dock.show{opacity:1;transform:none;pointer-events:auto;}
+.dock-btn{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(12,17,34,.82);color:var(--ink);display:grid;place-items:center;cursor:pointer;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 10px 28px rgba(0,0,0,.38);transition:all .25s;}
+.dock-btn:hover{background:rgba(255,211,110,.16);border-color:rgba(255,211,110,.55);color:var(--gold);transform:translateY(-3px) scale(1.04);}
+.dock-btn svg{width:19px;height:19px;}
+.click-ripple{position:fixed;z-index:900;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;border:2px solid rgba(255,211,110,.85);box-shadow:0 0 14px rgba(255,211,110,.55),inset 0 0 8px rgba(147,148,255,.4);pointer-events:none;animation:rippleOut .72s cubic-bezier(.2,.7,.2,1) forwards;}
+@keyframes rippleOut{0%{transform:scale(.35);opacity:1;}100%{transform:scale(7.5);opacity:0;}}
+
+@media (max-width:1180px){.chapter-dots{display:none;}}
+@media (max-width:980px){
+  .crew-layout{grid-template-columns:1fr;gap:12px;}
+  .crew-stage{max-width:410px;--r:165px;--cw:126px;--ch:154px;}
+  .crew-desc{max-width:none;min-height:0;}
+}
+@media (max-width:720px){
+  .crew-layout{padding:24px 16px 18px;border-radius:25px;}
+  .crew-count{margin-bottom:8px;}
+  .crew-count #crewIndex{font-size:48px;}
+  .crew-role{font-size:31px;margin-bottom:8px;}
+  .crew-desc{font-size:14.5px;line-height:1.8;margin-bottom:16px;}
+  .crew-stage{max-width:336px;--r:104px;--cw:100px;--ch:128px;perspective:820px;}
+  .crew-card{border-radius:16px;gap:5px;padding:8px;}
+  .crew-card .ico{font-size:28px;}
+  .crew-card b{font-size:14.5px;}
+  .crew-card small{font-size:7.5px;letter-spacing:.12em;}
+  .crew-core{width:74px;height:74px;margin:-37px 0 0 -37px;font-size:22px;}
+  .crew-btn{width:40px;height:40px;}
+  .crew-auto{height:40px;padding:0 14px;font-size:12px;}
+  .float-dock{right:14px;bottom:18px;gap:8px;}
+  .dock-btn{width:42px;height:42px;}
+  .toast{bottom:84px!important;}
+}
 </style>
 </head>
 <body>
@@ -349,7 +437,7 @@ footer a:hover{color:var(--gold);}
 <div id="loader" aria-hidden="true">
   <div class="loader-inner">
     <div class="loader-mark">LOADING · ANNUAL REPORT</div>
-    <div class="loader-year">2026</div>
+    <div class="loader-orb"><div class="loader-year">2026</div></div>
     <div class="loader-bar"><i id="loaderBar"></i></div>
     <div class="loader-text">正在组装我的年度报告 <span id="loaderPct">0</span>%</div>
   </div>
@@ -369,6 +457,7 @@ footer a:hover{color:var(--gold);}
   </a>
   <div class="top-actions">
     <nav class="top-nav" aria-label="页面导航">
+      <a href="#crew">队伍</a>
       <a href="#stats">数字</a>
       <a href="#timeline">轨迹</a>
       <a href="#badges">徽章</a>
@@ -388,10 +477,10 @@ footer a:hover{color:var(--gold);}
   <section class="hero" id="hero">
     <div class="hero-kicker reveal"><span class="pulse-dot"></span> 2026 YEAR IN REVIEW · 我的年度折腾报告</div>
     <div class="hero-year" id="heroYear" aria-label="2026">2026</div>
-    <h1 class="reveal" style="--d:.08s">43 岁，我给自己配了<br><em>一支 AI 队伍</em></h1>
-    <p class="hero-sub reveal" style="--d:.16s">不是逆袭剧本。是一个 HR 老兵，在 AI 时代认真折腾的 <strong>125</strong> 天。</p>
+    <h1 class="reveal" style="--d:.08s">这一年，我给自己<br><em>配了一支 AI 队伍</em></h1>
+    <p class="hero-sub reveal" style="--d:.16s">不是逆袭剧本。是一个爱折腾的 HR，在 AI 时代认真记录的 <strong>125</strong> 天。</p>
     <div class="hero-tags reveal" style="--d:.24s">
-      <span class="chip"><i></i>HR 老兵</span>
+      <span class="chip"><i></i>HR 从业者</span>
       <span class="chip"><i></i>AI 重度玩家</span>
       <span class="chip"><i></i>知乎「下巴」</span>
       <span class="chip"><i></i>业余造物者</span>
@@ -417,14 +506,46 @@ footer a:hover{color:var(--gold);}
   <div class="ticker-wrap">
     <div class="ticker">
       <div class="ticker-group">
-        <span>HR 老兵 <b>✦</b></span><span>AI 重度玩家 <b>✦</b></span><span>AI 学习笔记 <b>✦</b></span><span>从 0 到 1 造工具 <b>✦</b></span><span>Python 零基础起步 <b>✦</b></span><span>知乎「下巴」 <b>✦</b></span><span>写点科幻 <b>✦</b></span><span>做个游戏 <b>✦</b></span><span>永远好奇 <b>✦</b></span>
+        <span>爱折腾的 HR <b>✦</b></span><span>AI 重度玩家 <b>✦</b></span><span>AI 学习笔记 <b>✦</b></span><span>从 0 到 1 造工具 <b>✦</b></span><span>Python 零基础起步 <b>✦</b></span><span>知乎「下巴」 <b>✦</b></span><span>写点科幻 <b>✦</b></span><span>做个游戏 <b>✦</b></span><span>永远好奇 <b>✦</b></span>
       </div>
       <div class="ticker-group">
-        <span>HR 老兵 <b>✦</b></span><span>AI 重度玩家 <b>✦</b></span><span>AI 学习笔记 <b>✦</b></span><span>从 0 到 1 造工具 <b>✦</b></span><span>Python 零基础起步 <b>✦</b></span><span>知乎「下巴」 <b>✦</b></span><span>写点科幻 <b>✦</b></span><span>做个游戏 <b>✦</b></span><span>永远好奇 <b>✦</b></span>
+        <span>爱折腾的 HR <b>✦</b></span><span>AI 重度玩家 <b>✦</b></span><span>AI 学习笔记 <b>✦</b></span><span>从 0 到 1 造工具 <b>✦</b></span><span>Python 零基础起步 <b>✦</b></span><span>知乎「下巴」 <b>✦</b></span><span>写点科幻 <b>✦</b></span><span>做个游戏 <b>✦</b></span><span>永远好奇 <b>✦</b></span>
       </div>
     </div>
   </div>
   </div>
+
+  <!-- 00 CREW -->
+  <section class="section crew-section" id="crew">
+    <div class="eyebrow reveal">00 / MEET MY CREW</div>
+    <h2 class="sec-title reveal">我的 AI 队伍，<br><em>全员在线</em>。</h2>
+    <p class="sec-desc reveal">一个“我”，加上一群随叫随到的搭子。拖动、点击或等它自己转——看看他们平时都陪我干什么。</p>
+
+    <div class="crew-layout reveal" id="crewLayout">
+      <div class="crew-copy" aria-live="polite">
+        <div class="crew-count"><span id="crewIndex">01</span><small>/ 06</small></div>
+        <h3 class="crew-role" id="crewRole">写作搭子</h3>
+        <p class="crew-desc" id="crewDesc">从一句废话到一篇文章，陪我把想法捋顺，把句子改到像人话。</p>
+        <div class="crew-controls">
+          <button class="crew-btn" id="crewPrev" type="button" aria-label="上一位搭子">←</button>
+          <button class="crew-btn" id="crewNext" type="button" aria-label="下一位搭子">→</button>
+          <button class="crew-auto" id="crewAuto" type="button" aria-label="切换自动旋转">自动旋转 ON</button>
+          <span class="crew-dots" id="crewDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span>
+        </div>
+      </div>
+      <div class="crew-stage" id="crewStage" role="img" aria-label="六位 AI 搭子绕着“我”旋转的三维卡片环">
+        <div class="crew-core" aria-hidden="true"><span>我</span></div>
+        <div class="crew-ring" id="crewRing" aria-hidden="true">
+          <div class="crew-card is-front" style="--i:0;--c:rgba(94,234,212,.26)"><span class="ico">✍️</span><b>写作搭子</b><small>WRITER</small></div>
+          <div class="crew-card" style="--i:1;--c:rgba(255,211,110,.25)"><span class="ico">🧩</span><b>代码搭子</b><small>CODER</small></div>
+          <div class="crew-card" style="--i:2;--c:rgba(255,134,189,.25)"><span class="ico">💡</span><b>脑洞搭子</b><small>IDEA</small></div>
+          <div class="crew-card" style="--i:3;--c:rgba(147,148,255,.27)"><span class="ico">🔭</span><b>资料搭子</b><small>RESEARCH</small></div>
+          <div class="crew-card" style="--i:4;--c:rgba(94,234,212,.24)"><span class="ico">🎨</span><b>视觉搭子</b><small>DESIGN</small></div>
+          <div class="crew-card" style="--i:5;--c:rgba(255,159,96,.25)"><span class="ico">🎓</span><b>学习搭子</b><small>COACH</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- 01 STATS -->
   <section class="section" id="stats">
@@ -436,7 +557,7 @@ footer a:hover{color:var(--gold);}
       <article class="stat-card big reveal" style="--d:.02s">
         <div class="stat-top"><span class="stat-idx">01 / DAYS</span><span class="stat-label">有记录的日子</span></div>
         <div class="stat-number"><span data-count="125">125</span><small>天</small></div>
-        <p>从夏末到年末，我和 AI 搭档在线协作的全部日子。差不多够一只小猫长大，也够一个中年 HR <strong>重新当一次新手</strong>。</p>
+        <p>从夏末到年末，我和 AI 搭档在线协作的全部日子。差不多够一只小猫长大，也够一个 HR <strong>重新当一次新手</strong>。</p>
       </article>
       <article class="stat-card big reveal" style="--d:.08s">
         <div class="stat-top"><span class="stat-idx">02 / ACTIVE DAYS</span><span class="stat-label">有对话的高能日</span></div>
@@ -638,7 +759,7 @@ footer a:hover{color:var(--gold);}
       <article class="word reveal">
         <span class="word-index">04</span>
         <div><h3 class="word-title">试试看</h3><span class="word-en">shì · shì · kàn</span></div>
-        <p class="word-def">43 岁，Python 零基础。先装上，跑通第一行，再谈会不会。<strong>“不会”不是终点，“还没学”才是。</strong></p>
+        <p class="word-def">Python 零基础。先装上，跑通第一行，再谈会不会。<strong>“不会”不是终点，“还没学”才是。</strong></p>
       </article>
       <article class="word reveal">
         <span class="word-index">05</span>
@@ -654,7 +775,7 @@ footer a:hover{color:var(--gold);}
     <div class="outro-inner">
       <div class="eyebrow reveal">05 / NEXT LEVEL</div>
       <h2 class="outro-title reveal">2026，我把“不会”<br>改成了 <em>“试试看”</em>。</h2>
-      <p class="reveal">这一年没有惊天动地。只有一个 43 岁的 HR，把每天遇到的真问题，一个个拆开、问到底、做成工具、再写下来。</p>
+      <p class="reveal">这一年没有惊天动地。只有一个爱折腾的 HR，把每天遇到的真问题，一个个拆开、问到底、做成工具、再写下来。</p>
       <p class="reveal">没有逆袭剧本，但我确实比去年更敢了一点。</p>
       <p class="outro-final reveal">2027，<strong>继续升级。</strong></p>
       <div class="outro-actions reveal">
@@ -662,15 +783,29 @@ footer a:hover{color:var(--gold);}
         <button class="btn btn-ghost" id="sparkBtn" type="button">点亮 2027 <span aria-hidden="true">✦</span></button>
         <button class="btn btn-ghost" id="shareBtn2" type="button">分享给朋友</button>
       </div>
-      <div class="sign reveal">—— 一个 43 岁的 HR，写于 2026 年冬</div>
+      <div class="sign reveal">—— 一个 HR，写于 2026 年冬</div>
     </div>
   </section>
 </main>
 
 <footer>
-  <span>© 2026 一个 43 岁的 HR · 2026 Year in Review</span>
+  <span>© 2026 一个 HR · 2026 Year in Review</span>
   <span>Built with curiosity, coffee &amp; a very good AI team · <a href="https://github.com/flyfree007-droid/2026-year-review" target="_blank" rel="noopener">View source</a></span>
 </footer>
+
+<nav class="chapter-dots" id="chapterDots" aria-label="章节导航">
+  <a href="#crew" data-target="crew" data-label="AI 队伍" aria-label="AI 队伍"><span></span></a>
+  <a href="#stats" data-target="stats" data-label="数字" aria-label="数字"><span></span></a>
+  <a href="#timeline" data-target="timeline" data-label="轨迹" aria-label="轨迹"><span></span></a>
+  <a href="#badges" data-target="badges" data-label="徽章" aria-label="徽章"><span></span></a>
+  <a href="#glossary" data-target="glossary" data-label="词典" aria-label="词典"><span></span></a>
+  <a href="#outro" data-target="outro" data-label="2027" aria-label="2027"><span></span></a>
+</nav>
+<div class="float-dock" id="floatDock" aria-label="快捷操作">
+  <button class="dock-btn" id="dockTop" type="button" aria-label="回到顶部" title="回到顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+  <button class="dock-btn" id="dockPoster" type="button" aria-label="生成年度海报" title="生成年度海报"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 15l-5-5L5 19"/></svg></button>
+  <button class="dock-btn" id="dockShare" type="button" aria-label="分享这个页面" title="分享这个页面"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg></button>
+</div>
 
 <!-- POSTER MODAL -->
 <div class="modal" id="posterModal" role="dialog" aria-modal="true" aria-labelledby="posterModalTitle" aria-hidden="true">
@@ -749,6 +884,7 @@ footer a:hover{color:var(--gold);}
   var topbar = qs('#topbar');
   var progress = qs('#scrollProgress');
   var heroYear = qs('#heroYear');
+  var floatDock = qs('#floatDock');
   var scrollTicking = false;
   function onScroll() {
     var y = window.scrollY || window.pageYOffset || 0;
@@ -756,6 +892,7 @@ footer a:hover{color:var(--gold);}
     var ratio = clamp(y / max, 0, 1);
     if (progress) progress.style.width = (ratio * 100) + '%';
     if (topbar) topbar.classList.toggle('is-scrolled', y > 24);
+    if (floatDock) floatDock.classList.toggle('show', y > 520);
     if (heroYear && !reduceMotion && y < window.innerHeight * 1.2) {
       var p = clamp(y / (window.innerHeight * 0.95), 0, 1);
       heroYear.style.transform = 'translate3d(0,' + (p * 90).toFixed(2) + 'px,0) scale(' + (1 - p * 0.04).toFixed(4) + ')';
@@ -826,12 +963,51 @@ footer a:hover{color:var(--gold);}
     }, { passive: true });
   }
 
+  /* ---------- click ripple ---------- */
+  if (!reduceMotion) {
+    on(doc, 'pointerdown', function (e) {
+      if (e.pointerType === 'mouse' && typeof e.button === 'number' && e.button !== 0) return;
+      var r = doc.createElement('span');
+      r.className = 'click-ripple';
+      r.style.left = e.clientX + 'px';
+      r.style.top = e.clientY + 'px';
+      doc.body.appendChild(r);
+      setTimeout(function () { if (r.parentNode) r.parentNode.removeChild(r); }, 780);
+    }, { passive: true });
+  }
+
+  /* ---------- chapter dots ---------- */
+  (function chapterNav() {
+    var dots = qsa('.chapter-dots a');
+    if (!dots.length) return;
+    var map = {};
+    dots.forEach(function (a) {
+      var sec = qs('#' + a.getAttribute('data-target'));
+      if (sec) map[a.getAttribute('data-target')] = a;
+    });
+    if ('IntersectionObserver' in window) {
+      var chIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          dots.forEach(function (d) { d.classList.remove('is-active'); });
+          var a = map[en.target.id];
+          if (a) a.classList.add('is-active');
+        });
+      }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
+      Object.keys(map).forEach(function (id) { chIO.observe(qs('#' + id)); });
+    }
+  })();
+
   /* ---------- background starfield ---------- */
   (function starfield() {
     var canvas = qs('#bgCanvas');
     if (!canvas || !canvas.getContext) return;
     var ctx = canvas.getContext('2d');
     var W = 0, H = 0, DPR = 1, stars = [], edges = [], shooting = null, lastShoot = 0;
+    var pointer = { x: -9999, y: -9999, active: false };
+    on(window, 'pointermove', function (e) { pointer.x = e.clientX; pointer.y = e.clientY; pointer.active = true; }, { passive: true });
+    on(window, 'pointerleave', function () { pointer.active = false; }, { passive: true });
+    on(window, 'blur', function () { pointer.active = false; });
     function rand(a, b) { return a + Math.random() * (b - a); }
     function resize() {
       DPR = Math.min(window.devicePixelRatio || 1, 2);
@@ -843,30 +1019,30 @@ footer a:hover{color:var(--gold);}
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) draw(0, true);
     }
     function init() {
-      var count = clamp(Math.floor(W * H / 17000), 46, 150);
+      var count = clamp(Math.floor(W * H / 13000), 56, 190);
       stars = [];
       for (var i = 0; i < count; i++) {
         var r = Math.random();
         stars.push({
           x: Math.random() * W, y: Math.random() * H,
-          r: rand(0.35, 1.55), base: rand(0.2, 0.72),
+          r: rand(0.35, 1.7), base: rand(0.22, 0.82),
           tw: rand(0.0006, 0.0024), phase: rand(0, Math.PI * 2),
           vx: rand(-0.035, 0.035), vy: rand(-0.028, 0.028),
           color: r < 0.2 ? '255,211,110' : (r < 0.42 ? '94,234,212' : (r < 0.72 ? '170,168,255' : '255,255,255'))
         });
       }
       edges = [];
-      var maxEdges = W < 700 ? 18 : 42;
+      var maxEdges = W < 700 ? 26 : 62;
       for (var i = 0; i < stars.length && edges.length < maxEdges; i++) {
         for (var j = i + 1; j < stars.length && edges.length < maxEdges; j++) {
           var dx = stars[i].x - stars[j].x, dy = stars[i].y - stars[j].y;
-          if (dx * dx + dy * dy < 125 * 125 && Math.random() < 0.35) edges.push([i, j]);
+          if (dx * dx + dy * dy < 135 * 135 && Math.random() < 0.42) edges.push([i, j]);
         }
       }
     }
     function spawnShooting(ts) {
       if (reduceMotion) return;
-      if (!shooting && ts - lastShoot > rand(4500, 9000)) {
+      if (!shooting && ts - lastShoot > rand(2800, 6200)) {
         lastShoot = ts;
         shooting = { x: rand(W * 0.25, W * 0.95), y: rand(-30, H * 0.28), len: rand(90, 170), speed: rand(7, 11), life: 0, max: rand(34, 52), angle: Math.PI * 0.74 };
       }
@@ -875,14 +1051,37 @@ footer a:hover{color:var(--gold);}
       ctx.clearRect(0, 0, W, H);
       var t = ts || 0;
       var reduced = forceStatic || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      // constellation lines
+      // constellation lines — glow up when the pointer comes near
       for (var k = 0; k < edges.length; k++) {
         var a = stars[edges[k][0]], b = stars[edges[k][1]];
         if (!a || !b) continue;
-        var alpha = Math.min(0.075, (a.base + b.base) * 0.06);
-        ctx.strokeStyle = 'rgba(170,185,255,' + alpha + ')';
-        ctx.lineWidth = 0.7;
+        var mx = (a.x + b.x) * 0.5, my = (a.y + b.y) * 0.5;
+        var boost = 0;
+        if (pointer.active) {
+          var pd = Math.sqrt((mx - pointer.x) * (mx - pointer.x) + (my - pointer.y) * (my - pointer.y));
+          boost = Math.max(0, 1 - pd / 220) * 0.34;
+        }
+        var alpha = Math.min(0.42, Math.min(0.13, (a.base + b.base) * 0.085) + boost);
+        ctx.strokeStyle = boost > 0.01 ? 'rgba(130,230,225,' + alpha.toFixed(3) + ')' : 'rgba(170,185,255,' + alpha.toFixed(3) + ')';
+        ctx.lineWidth = 0.7 + boost * 2.2;
         ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      }
+      // pointer constellation: thin threads to nearby stars
+      if (pointer.active && !reduced) {
+        for (var p = 0; p < stars.length; p++) {
+          var ps = stars[p];
+          var dpx = ps.x - pointer.x, dpy = ps.y - pointer.y;
+          var dist = Math.sqrt(dpx * dpx + dpy * dpy);
+          if (dist < 170) {
+            var pa = (1 - dist / 170);
+            ctx.strokeStyle = 'rgba(94,234,212,' + (pa * 0.34).toFixed(3) + ')';
+            ctx.lineWidth = 0.8;
+            ctx.beginPath(); ctx.moveTo(pointer.x, pointer.y); ctx.lineTo(ps.x, ps.y); ctx.stroke();
+            ctx.beginPath();
+            ctx.fillStyle = 'rgba(94,234,212,' + (pa * 0.55).toFixed(3) + ')';
+            ctx.arc(ps.x, ps.y, ps.r * 1.5, 0, Math.PI * 2); ctx.fill();
+          }
+        }
       }
       // stars
       for (var i = 0; i < stars.length; i++) {
@@ -927,6 +1126,76 @@ footer a:hover{color:var(--gold);}
     });
     resize();
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) requestAnimationFrame(draw);
+  })();
+
+  /* ---------- 3D AI crew carousel ---------- */
+  (function crewCarousel() {
+    var ring = qs('#crewRing');
+    var layout = qs('#crewLayout');
+    var stage = qs('#crewStage');
+    if (!ring || !layout) return;
+    var crewData = [
+      { role: '写作搭子', desc: '从一句废话到一篇文章，陪我把想法捋顺，把句子改到像人话。' },
+      { role: '代码搭子', desc: '不会写代码？那就从第一行开始。它写、我验、再改一版，小工具就这么长出来。' },
+      { role: '脑洞搭子', desc: '给灵感接龙，给脑洞添柴：一个科幻设定、一个游戏规则，聊着聊着就有了形状。' },
+      { role: '资料搭子', desc: '查资料、做对比、找线索。遇到不懂的，先问它，再自己去验证。' },
+      { role: '视觉搭子', desc: '给文字配一张脸：排版、配色、生成海报，让每一次总结都能被看见。' },
+      { role: '学习搭子', desc: '新概念拆成小步，一步一步来。先跑通，再精通；不会的，就现学。' }
+    ];
+    var crewSteps = 0, crewPaused = reduceMotion, crewHover = false, crewVisible = false;
+    var cards = qsa('.crew-card', ring);
+    var dots = qsa('#crewDots i');
+    var autoBtn = qs('#crewAuto');
+    function applyCrew() {
+      var idx = ((crewSteps % crewData.length) + crewData.length) % crewData.length;
+      ring.style.transform = 'rotateX(-8deg) rotateY(' + (-crewSteps * 60) + 'deg)';
+      cards.forEach(function (card, i) { card.classList.toggle('is-front', i === idx); });
+      dots.forEach(function (dot, i) { dot.classList.toggle('on', i === idx); });
+      var r = qs('#crewRole'), d = qs('#crewDesc'), n = qs('#crewIndex');
+      if (r) r.textContent = crewData[idx].role;
+      if (d) d.textContent = crewData[idx].desc;
+      if (n) n.textContent = '0' + (idx + 1);
+    }
+    function setPaused(v) {
+      crewPaused = v;
+      if (autoBtn) {
+        autoBtn.textContent = crewPaused ? '自动旋转 OFF' : '自动旋转 ON';
+        autoBtn.classList.toggle('is-off', crewPaused);
+        autoBtn.setAttribute('aria-pressed', crewPaused ? 'false' : 'true');
+      }
+    }
+    function go(delta) { crewSteps += delta; applyCrew(); }
+    on(qs('#crewPrev'), 'click', function () { setPaused(true); go(-1); });
+    on(qs('#crewNext'), 'click', function () { setPaused(true); go(1); });
+    on(autoBtn, 'click', function () { setPaused(!crewPaused); if (!crewPaused) applyCrew(); });
+    on(layout, 'pointerenter', function (e) { if (e.pointerType === 'mouse') crewHover = true; });
+    on(layout, 'pointerleave', function () { crewHover = false; });
+    on(layout, 'focusin', function () { crewHover = true; });
+    on(layout, 'focusout', function () { crewHover = false; });
+    // drag / swipe to spin
+    var dragX = 0, dragY = 0, dragging = false;
+    on(stage, 'pointerdown', function (e) {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      dragX = e.clientX; dragY = e.clientY; dragging = true;
+    }, { passive: true });
+    on(stage, 'pointerup', function (e) {
+      if (!dragging) return; dragging = false;
+      var dx = e.clientX - dragX, dy = e.clientY - dragY;
+      if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy) * 1.3) { setPaused(true); go(dx < 0 ? 1 : -1); }
+    }, { passive: true });
+    on(stage, 'pointercancel', function () { dragging = false; }, { passive: true });
+    if ('IntersectionObserver' in window) {
+      var crewIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { crewVisible = en.isIntersecting; });
+      }, { threshold: 0.22 });
+      crewIO.observe(layout);
+    } else { crewVisible = true; }
+    setInterval(function () {
+      if (reduceMotion || crewPaused || crewHover || !crewVisible || doc.hidden) return;
+      go(1);
+    }, 3200);
+    setPaused(crewPaused);
+    applyCrew();
   })();
 
   /* ---------- timeline ---------- */
@@ -1079,7 +1348,7 @@ footer a:hover{color:var(--gold);}
     } catch (err) { return false; }
   }
   function shareSite() {
-    var payload = { title: '43 岁，我给自己配了一支 AI 队伍', text: '一个 43 岁 HR 的 2026 年度折腾报告', url: location.href };
+    var payload = { title: '2026 · 我给自己配了一支 AI 队伍', text: '一个 HR 的 2026 年度折腾报告', url: location.href };
     function copyFallback() {
       copyText(location.href).then(function (ok) {
         showToast(ok ? '链接已复制，去朋友圈粘贴分享吧' : '请复制浏览器地址栏链接分享');
@@ -1146,7 +1415,7 @@ footer a:hover{color:var(--gold);}
     if ('letterSpacing' in x) x.letterSpacing = '0px';
     x.font = '500 26px "PingFang SC","Microsoft YaHei",sans-serif';
     x.fillStyle = 'rgba(247,243,234,.6)';
-    x.textAlign = 'right'; x.fillText('一个 43 岁 HR 的年度折腾报告', W - 80, 112);
+    x.textAlign = 'right'; x.fillText('一个 HR 的年度折腾报告', W - 80, 112);
     x.textAlign = 'left';
     // 2026 huge
     var yearGrad = x.createLinearGradient(66, 0, 1000, 0);
@@ -1156,12 +1425,12 @@ footer a:hover{color:var(--gold);}
     x.fillText('2026', 58, 388); x.restore();
     // title
     x.fillStyle = '#f7f3ea'; x.font = '800 78px "PingFang SC","Microsoft YaHei",sans-serif';
-    x.fillText('43 岁，我给自己配了', 80, 510);
-    x.fillStyle = yearGrad; x.fillText('一支 AI 队伍', 80, 612);
+    x.fillText('这一年，我给自己', 80, 510);
+    x.fillStyle = yearGrad; x.fillText('配了一支 AI 队伍', 80, 612);
     // subtitle
     x.fillStyle = 'rgba(247,243,234,.72)'; x.font = '400 31px "PingFang SC","Microsoft YaHei",sans-serif';
-    x.fillText('不是逆袭剧本，是一个 HR 老兵在 AI 时代', 82, 692);
-    x.fillText('认真折腾的 125 天。', 82, 740);
+    x.fillText('不是逆袭剧本，是一个爱折腾的 HR 在 AI 时代', 82, 692);
+    x.fillText('认真记录的 125 天。', 82, 740);
     // divider
     var lineGrad = x.createLinearGradient(80, 0, 1000, 0); lineGrad.addColorStop(0, 'rgba(124,239,220,.7)'); lineGrad.addColorStop(1, 'rgba(255,255,255,0)');
     x.strokeStyle = lineGrad; x.lineWidth = 1.5; x.beginPath(); x.moveTo(80, 806); x.lineTo(1000, 806); x.stroke();
@@ -1275,6 +1544,11 @@ footer a:hover{color:var(--gold);}
       }
     });
   })();
+
+  /* ---------- floating dock ---------- */
+  on(qs('#dockTop'), 'click', function () { window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); });
+  on(qs('#dockPoster'), 'click', function () { openPoster(this); });
+  on(qs('#dockShare'), 'click', shareSite);
 })();
 </script>
 </body>
